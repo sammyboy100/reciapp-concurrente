@@ -1,0 +1,5 @@
+experimentos/datos_raft/
+datos/
+*.db
+*.db-*
+__pycache__/
