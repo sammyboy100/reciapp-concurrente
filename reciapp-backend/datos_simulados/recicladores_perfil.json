@@ -1,0 +1,10 @@
+{
+  "nota": "Datos de demostración del perfil público de cada reciclador (foto = personaje del pack ReciApp).",
+  "recicladores": {
+    "juan.reciclador@reciapp.pe": {"foto": "npc-reciclador", "vehiculo": "Triciclo de carga", "color_vehiculo": "verde", "desde": 2016, "asociacion": "Asociación de Recicladores Puente Piedra Limpio", "bio": "Reciclo desde hace años en Santa Rosa. Llego puntual y dejo todo limpio.", "idiomas": ["Español", "Quechua"]},
+    "rosa.reciclador@reciapp.pe": {"foto": "npc-recicladora", "vehiculo": "Mototaxi de carga", "color_vehiculo": "azul", "desde": 2019, "asociacion": "Asociación de Recicladoras Zapallal Verde", "bio": "Trabajo por las tardes y noches en Zapallal. Si necesitas bolsas, avísame en la solicitud.", "idiomas": ["Español"]},
+    "pedro.reciclador@reciapp.pe": {"foto": "npc-vecino-joven", "vehiculo": "Triciclo con toldo", "color_vehiculo": "amarillo", "desde": 2021, "asociacion": "Asociación de Recicladores Puente Piedra Limpio", "bio": "Hago recojos en Shangrila y Las Vegas por las mañanas. Puedo ayudar a cargar.", "idiomas": ["Español"]},
+    "mateo.reciclador@reciapp.pe": {"foto": "npc-estudiante", "vehiculo": "Triciclo de carga", "color_vehiculo": "rojo", "desde": 2024, "asociacion": "En validación", "bio": "Nuevo en ReciApp.", "idiomas": ["Español"]},
+    "carmen.reciclador@reciapp.pe": {"foto": "npc-madre", "vehiculo": "Triciclo de carga", "color_vehiculo": "verde", "desde": 2023, "asociacion": "En validación", "bio": "Nueva en ReciApp.", "idiomas": ["Español"]}
+  }
+}

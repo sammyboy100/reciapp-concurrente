@@ -1,0 +1,2 @@
+Personajes de ReciApp (Recci y 10 vecinos): pack ReciApp_pack_transparente, propiedad del equipo ReciApp.
+Sprites WebP con canal alfa: poses/ (Recci de cuerpo entero), expresiones/ (rostro de Recci), npcs/ (vecinos y recicladores).

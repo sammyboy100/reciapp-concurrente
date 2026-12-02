@@ -1,0 +1,2 @@
+Ilustraciones: Open Peeps de Pablo Stanley (https://www.openpeeps.com), licencia CC0.
+Compuestas (cuerpo + cabeza + cara) a partir del paquete npm @opeepsfun/open-peeps (MIT).

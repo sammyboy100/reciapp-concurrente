@@ -1,0 +1,148 @@
+{
+  "nota": "Catálogo de demostración. Los aliados son ficticios; el canje nunca entrega dinero (fuera de alcance, ver Informe PC2). El canje lo gestiona ReciApp con el aliado y el código llega al correo; el reciclador no interviene.",
+  "recompensas": [
+    {
+      "id": "sorteo-bici",
+      "nombre": "Boleto para el sorteo de una bicicleta",
+      "descripcion": "Sorteo mensual entre vecinos que reciclan. Puedes comprar varios boletos.",
+      "creditos": 50,
+      "categoria": "sorteo",
+      "aliado": "ReciApp",
+      "pose": "celebrando",
+      "nivel_minimo": "Semilla",
+      "instrucciones": "El sorteo es el último sábado del mes. Te avisamos por correo si ganas."
+    },
+    {
+      "id": "bolsa-reutilizable",
+      "nombre": "Bolsa reutilizable ReciApp",
+      "descripcion": "Bolsa de tela para separar tus reciclables.",
+      "creditos": 120,
+      "categoria": "producto",
+      "aliado": "ReciApp",
+      "pose": "bolsa",
+      "nivel_minimo": "Semilla",
+      "instrucciones": "Recógela en el módulo ReciApp de la Municipalidad de Puente Piedra mostrando este código."
+    },
+    {
+      "id": "descuento-bodega",
+      "nombre": "10 % de descuento en Bodega Santa Rosa",
+      "descripcion": "Cupón para una compra de hasta S/ 50. Válido 30 días.",
+      "creditos": 150,
+      "categoria": "descuento",
+      "aliado": "Bodega Santa Rosa (aliado de demostración)",
+      "pose": "mostrando-app",
+      "nivel_minimo": "Semilla",
+      "instrucciones": "Muestra el código en caja antes de pagar. Válido 30 días."
+    },
+    {
+      "id": "menu-vecinal",
+      "nombre": "Menú del día en Comedor Las Lomas",
+      "descripcion": "Un menú completo (entrada, fondo y refresco).",
+      "creditos": 250,
+      "categoria": "descuento",
+      "aliado": "Comedor Las Lomas (aliado de demostración)",
+      "pose": "pulgar-arriba",
+      "nivel_minimo": "Semilla",
+      "instrucciones": "Muestra el código al pedir. De lunes a sábado, de 12:00 a 15:00."
+    },
+    {
+      "id": "arbol-parque",
+      "nombre": "Plantar un árbol en tu barrio",
+      "descripcion": "Donación a la campaña de arborización del distrito. Recibes la foto de tu árbol.",
+      "creditos": 400,
+      "categoria": "donacion",
+      "aliado": "Campaña vecinal Puente Piedra Verde",
+      "pose": "saludando",
+      "nivel_minimo": "Semilla",
+      "instrucciones": "No tienes que hacer nada: te enviaremos la foto de tu árbol a este correo."
+    },
+    {
+      "id": "kit-compost",
+      "nombre": "Kit de compostaje casero",
+      "descripcion": "Compostera de 20 L y guía para convertir tus orgánicos en abono.",
+      "creditos": 600,
+      "categoria": "producto",
+      "aliado": "ReciApp",
+      "pose": "caja",
+      "nivel_minimo": "Semilla",
+      "instrucciones": "Recógelo en el módulo ReciApp de la Municipalidad mostrando este código."
+    },
+    {
+      "id": "polo-recci",
+      "nombre": "Polo edición Recci",
+      "descripcion": "Polo de algodón con Recci. Solo para vecinos de nivel Árbol o más.",
+      "creditos": 300,
+      "categoria": "exclusivo",
+      "aliado": "ReciApp",
+      "pose": "pulgar-arriba",
+      "nivel_minimo": "Árbol",
+      "instrucciones": "Recógelo en el módulo ReciApp; indica tu talla al mostrar el código."
+    },
+    {
+      "id": "kit-escolar",
+      "nombre": "Kit escolar de material reciclado",
+      "descripcion": "Cuadernos, lápices y cartuchera hechos con papel y plástico recuperado.",
+      "creditos": 350,
+      "categoria": "exclusivo",
+      "aliado": "Taller Recicla y Crea (aliado de demostración)",
+      "pose": "mostrando-app",
+      "nivel_minimo": "Árbol",
+      "instrucciones": "Canjéalo en el taller mostrando el código, de lunes a viernes."
+    },
+    {
+      "id": "mochila-botellas",
+      "nombre": "Mochila hecha con 20 botellas",
+      "descripcion": "Mochila impermeable fabricada con PET reciclado del distrito.",
+      "creditos": 700,
+      "categoria": "exclusivo",
+      "aliado": "Taller Recicla y Crea (aliado de demostración)",
+      "pose": "bolsa",
+      "nivel_minimo": "Bosque",
+      "instrucciones": "Canjéala en el taller mostrando el código."
+    },
+    {
+      "id": "cine-doble",
+      "nombre": "Entrada doble al Cine Vecinal",
+      "descripcion": "Dos entradas para la función del fin de semana con canchita.",
+      "creditos": 500,
+      "categoria": "exclusivo",
+      "aliado": "Cine Vecinal Puente Piedra (aliado de demostración)",
+      "pose": "celebrando",
+      "nivel_minimo": "Bosque",
+      "instrucciones": "Muestra el código en boletería. Válido 60 días."
+    },
+    {
+      "id": "taller-upcycling",
+      "nombre": "Taller de upcycling con un artista local",
+      "descripcion": "Aprende a convertir residuos en objetos útiles. Cupos limitados.",
+      "creditos": 800,
+      "categoria": "exclusivo",
+      "aliado": "ReciApp",
+      "pose": "megafono",
+      "nivel_minimo": "Guardián verde",
+      "instrucciones": "Te escribiremos a este correo con la fecha y el lugar del taller."
+    },
+    {
+      "id": "bici-reacondicionada",
+      "nombre": "Bicicleta reacondicionada",
+      "descripcion": "Bicicleta urbana restaurada por el taller municipal, con casco.",
+      "creditos": 2500,
+      "categoria": "exclusivo",
+      "aliado": "Taller municipal (aliado de demostración)",
+      "pose": "corriendo",
+      "nivel_minimo": "Héroe del barrio",
+      "instrucciones": "Te llamaremos para coordinar la entrega en tu casa."
+    },
+    {
+      "id": "mural-verde",
+      "nombre": "Tu nombre en el mural verde del distrito",
+      "descripcion": "Tu nombre pintado en el mural de los vecinos que más reciclan.",
+      "creditos": 1500,
+      "categoria": "exclusivo",
+      "aliado": "Municipalidad de Puente Piedra (demostración)",
+      "pose": "saludando",
+      "nivel_minimo": "Leyenda ReciApp",
+      "instrucciones": "Te enviaremos la foto del mural con tu nombre a este correo."
+    }
+  ]
+}

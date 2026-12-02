@@ -1,0 +1,107 @@
+[
+ {
+  "pagina": "Login",
+  "ruta": "/login",
+  "violaciones": []
+ },
+ {
+  "pagina": "Inicio ciudadano",
+  "ruta": "/ciudadano",
+  "violaciones": []
+ },
+ {
+  "pagina": "Mis solicitudes",
+  "ruta": "/ciudadano/solicitudes",
+  "violaciones": []
+ },
+ {
+  "pagina": "Salas",
+  "ruta": "/salas",
+  "violaciones": []
+ },
+ {
+  "pagina": "Sala + jornadas",
+  "ruta": "/salas/1",
+  "violaciones": []
+ },
+ {
+  "pagina": "Perfil y accesibilidad",
+  "ruta": "/perfil",
+  "violaciones": []
+ },
+ {
+  "pagina": "Encuesta SUS",
+  "ruta": "/encuesta",
+  "violaciones": []
+ },
+ {
+  "pagina": "Panel reciclador",
+  "ruta": "/reciclador",
+  "violaciones": [
+   {
+    "id": "color-contrast",
+    "impact": "serious",
+    "help": "Elements must meet minimum color contrast ratio thresholds",
+    "n": 1,
+    "ej": [
+     ".rk-btn :: Fix any of the following:   Element has insufficient color contrast of 1.26 (foreground color: #ffffff, background color: #e1e7da, font size: 12.4pt (16.5px), font weight: bold). Expected contrast ratio of 4.5:1"
+    ]
+   }
+  ]
+ },
+ {
+  "pagina": "Métricas admin",
+  "ruta": "/admin/metricas",
+  "violaciones": []
+ },
+ {
+  "pagina": "Detalle del recojo",
+  "ruta": "/ciudadano/solicitudes/19",
+  "violaciones": []
+ },
+ {
+  "pagina": "Canje",
+  "ruta": "/ciudadano/canje",
+  "violaciones": []
+ },
+ {
+  "pagina": "Niveles",
+  "ruta": "/ciudadano/niveles",
+  "violaciones": []
+ },
+ {
+  "pagina": "Mis correos",
+  "ruta": "/correos",
+  "violaciones": []
+ },
+ {
+  "pagina": "Centros de acopio",
+  "ruta": "/ciudadano/centros",
+  "violaciones": []
+ },
+ {
+  "pagina": "Notificaciones",
+  "ruta": "/notificaciones",
+  "violaciones": []
+ },
+ {
+  "pagina": "Ganancias",
+  "ruta": "/reciclador/ganancias",
+  "violaciones": []
+ },
+ {
+  "pagina": "Panel admin",
+  "ruta": "/admin",
+  "violaciones": []
+ },
+ {
+  "pagina": "Inicio público",
+  "ruta": "/",
+  "violaciones": []
+ },
+ {
+  "pagina": "Recuperar contraseña",
+  "ruta": "/recuperar",
+  "violaciones": []
+ }
+]

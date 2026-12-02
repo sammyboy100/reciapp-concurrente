@@ -1,0 +1,11 @@
+{
+  "nota": "Puntos de acopio de demostración en Puente Piedra. Nombres, direcciones y horarios son simulados para el prototipo.",
+  "centros": [
+    {"id": "pv-municipal", "nombre": "Punto Verde Municipal", "direccion": "Av. Puente Piedra 410, Cercado", "latitud": -11.8665, "longitud": -77.0745, "horario": "Lun a sáb · 8:00–17:00", "materiales": ["plastico", "papel", "carton", "vidrio", "metal"], "tipo": "Municipal"},
+    {"id": "acopio-zapallal", "nombre": "Centro de Acopio Zapallal", "direccion": "Av. Lecaros 1210, Zapallal", "latitud": -11.8478, "longitud": -77.0838, "horario": "Lun a vie · 9:00–18:00", "materiales": ["plastico", "carton", "metal"], "tipo": "Asociación de recicladores"},
+    {"id": "ecopunto-santa-rosa", "nombre": "Ecopunto Santa Rosa", "direccion": "Parque Santa Rosa, Jr. Los Pinos s/n", "latitud": -11.8602, "longitud": -77.0712, "horario": "Sáb y dom · 9:00–13:00", "materiales": ["plastico", "papel", "vidrio", "organico"], "tipo": "Vecinal"},
+    {"id": "raee-norte", "nombre": "Punto RAEE Lima Norte", "direccion": "Av. Buenos Aires 1550, Puente Piedra", "latitud": -11.8728, "longitud": -77.0679, "horario": "Mar a sáb · 10:00–16:00", "materiales": ["electronicos", "metal"], "tipo": "Electrónicos (RAEE)"},
+    {"id": "colegio-fe-alegria", "nombre": "Contenedores I.E. Fe y Alegría", "direccion": "Calle Las Lomas 300, Puente Piedra", "latitud": -11.8551, "longitud": -77.0790, "horario": "Lun a vie · 7:30–13:00", "materiales": ["papel", "carton", "plastico"], "tipo": "Colegio"},
+    {"id": "mercado-compost", "nombre": "Compostera del Mercado Las Flores", "direccion": "Panamericana Norte km 31", "latitud": -11.8790, "longitud": -77.0735, "horario": "Todos los días · 6:00–12:00", "materiales": ["organico"], "tipo": "Mercado"}
+  ]
+}

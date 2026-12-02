@@ -7,6 +7,31 @@ Curso: Programación Concurrente y Distribuida · Docente: Yuri Núñez Medrano.
 
 ---
 
+## Qué hay en este repositorio
+
+Es **ReciApp completa** (la app que ya funciona: frontend, backend y base de datos) **más** el trabajo del curso de Concurrente y Distribuida: el algoritmo de consenso Raft y los experimentos.
+
+```
+reciapp-frontend/   app web (React + Vite, PWA): vecino, reciclador y administrador
+reciapp-backend/    API (Python, FastAPI, WebSocket) y base de datos (PostgreSQL)
+docker-compose.yml  levanta la app completa con un solo comando
+raft/               nodo Raft implementado desde cero (Python: socket, threading, queue)
+experimentos/       carrera de recicladores y pruebas del clúster Raft
+banner/             banner de la feria (plantilla oficial + scripts que lo llenan)
+docs/               arquitectura, instalación, historias de usuario y capturas de ReciApp
+RECIAPP.md          descripción completa de la app ReciApp
+```
+
+### Levantar la app ReciApp
+
+```bash
+docker compose up -d --build
+```
+
+Luego abre http://localhost:4180. Cuentas de prueba (contraseña `Reciapp2026!`): `lucia@reciapp.pe` (vecina), `juan.reciclador@reciapp.pe` (reciclador), `admin@reciapp.pe` (administrador). Más detalles en [RECIAPP.md](RECIAPP.md) y [docs/INSTALACION.md](docs/INSTALACION.md).
+
+La asignación de pedidos de la app ya usa la operación atómica (`reciapp-backend/app/crud/crud_solicitud.py`, función `tomar`).
+
 ## La idea en una frase
 
 En ReciApp, un vecino de Puente Piedra pide un recojo y los recicladores cercanos lo «toman» desde su celular. Este proyecto garantiza que **cada pedido tenga un solo dueño**, aunque cientos de recicladores lo intenten al mismo tiempo y aunque se caiga un servidor.
@@ -100,15 +125,6 @@ python raft/dog_node.py --id 3 --local 3
 
 ## Siguiente paso
 Conectar el botón «Tomar» de la app ReciApp (FastAPI) al clúster Raft, para que la asignación real pase por el consenso, y repetir las pruebas con 5 nodos.
-
-## Estructura
-
-```
-raft/dog_node.py              nodo Raft (Python, desde cero)
-experimentos/carrera.py       experimento 1: condición de carrera
-experimentos/experimento_raft.py  experimento 2: rendimiento y caídas del líder
-banner/                       banner de la feria (plantilla oficial + scripts que lo llenan)
-```
 
 ## Referencias
 1. Ongaro, D. y Ousterhout, J. (2014). *In Search of an Understandable Consensus Algorithm*. USENIX ATC.

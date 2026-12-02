@@ -1,5 +1,16 @@
-experimentos/datos_raft/
-datos/
+
+# Copias de seguridad locales (no se suben)
 *.db
 *.db-*
+.env
+.pytest_cache/
+.venv/
 __pycache__/
+_respaldo*/
+_respaldo_antes_de_pc4/
+datos/
+dist/
+experimentos/datos_raft/
+node_modules/
+reciapp-backend/uploads/
+uploads/
